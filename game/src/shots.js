@@ -64,6 +64,12 @@ export function stageShot(name, game) {
     game.world.update(STEP, game.worldTime, game.plane.position);
     game.updateCamera(STEP);
   }
+  if (name === 'panorama') {
+    // Raise only the frozen viewpoint: parallax lowers the nearby plane clear
+    // of the distant ring while preserving the dawn horizon and island framing.
+    game.camera.position.y += 4;
+    game.camera.updateMatrixWorld();
+  }
   if (name === 'takeoff') {
     // Frame the newly airborne plane from the windsock side, keeping the
     // runway and its marker poles in view without changing the chase camera.

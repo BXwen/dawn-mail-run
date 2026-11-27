@@ -214,11 +214,15 @@ export class Archipelago {
       this.box(0.38, 0.035, 3.8, 0xd9c79e, r.x, 3.59, r.z + z);
     }
     for (const end of [-1, 1]) for (const dx of [-4, -2, 2, 4]) this.box(0.8, 0.04, 4.6, 0xf5e7c7, r.x + dx, 3.59, r.z + end * 46);
-    this.mesh(new T.CylinderGeometry(0.14, 0.16, 9, 6), 0xd4c4a1, r.x + 17, 7.8, r.z + 23);
-    const windsock = this.mesh(new T.CylinderGeometry(0.4, 0.75, 4.2, 8, 1, true), 0xe47e48, r.x + 18.8, 12, r.z + 23);
+    const windsockGroup = new T.Group(); this.scene.add(windsockGroup);
+    windsockGroup.position.set(r.x + 17, 3.3, r.z + 23);
+    // Keep the takeoff island's windsock a small background detail.
+    if (island.id === 'beacon') windsockGroup.scale.setScalar(0.45);
+    this.mesh(new T.CylinderGeometry(0.14, 0.16, 9, 6), 0xd4c4a1, 0, 4.5, 0, windsockGroup);
+    const windsock = this.mesh(new T.CylinderGeometry(0.4, 0.75, 4.2, 8, 1, true), 0xe47e48, 1.8, 8.7, 0, windsockGroup);
     windsock.rotation.z = -Math.PI / 2; windsock.rotation.y = -0.2;
     for (let i = 0; i < 3; i++) {
-      const band = this.mesh(new T.CylinderGeometry(0.49 + i * 0.09, 0.54 + i * 0.09, 0.38, 8, 1, true), 0xf0dfbb, r.x + 17.5 + i * 1.15, 12, r.z + 23);
+      const band = this.mesh(new T.CylinderGeometry(0.49 + i * 0.09, 0.54 + i * 0.09, 0.38, 8, 1, true), 0xf0dfbb, 0.5 + i * 1.15, 8.7, 0, windsockGroup);
       band.rotation.z = -Math.PI / 2;
     }
     const hut = this.box(8, 4.2, 7, 0xc4a77c, r.x + 24, 5.4, r.z - 25);
