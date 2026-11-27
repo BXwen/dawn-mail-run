@@ -1,6 +1,10 @@
 # 黎明邮路 / Dawn Mail Run
 
-驾驶水上邮机，在黎明时分给海上的岛村送信。
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/BXwen/dawn-mail-run/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/BXwen/dawn-mail-run/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+
+驾驶水上邮机，在黎明时分给海上的岛村送信。参赛作品：[make.fun「Make the best flight game」赏金页](https://make.fun/bounty/best-flight-game-20261126-0057)。
 
 ## 玩法与目标
 
